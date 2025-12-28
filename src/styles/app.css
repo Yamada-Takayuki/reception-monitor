@@ -1,0 +1,15 @@
+/* Basic layout styles for Reception Monitor starter */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.site-header {
+  background: linear-gradient(90deg,#0f172a,#1e293b);
+  color: white;
+}
+
+main.container {
+  padding-top: 2rem;
+}
